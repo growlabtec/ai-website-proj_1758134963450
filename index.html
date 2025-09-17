@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paws & Claws - Your New Best Friend Awaits!</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Custom Styles for Fonts and Animations -->
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Pacifico', cursive;
+        }
+        .animate-fade-in {
+            animation: fadeIn 1s ease-out;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .group:hover .group-hover\:scale-105 {
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body class="bg-amber-50 text-gray-800 antialiased">
+
+    <!-- Header & Navigation -->
+    <header class="bg-white shadow-sm sticky top-0 z-50">
+        <nav class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <a href="#" class="text-3xl font-bold text-green-600">Paws & Claws</a>
+            
+            <!-- Desktop Nav -->
+            <div class="hidden md:flex space-x-6">
+                <a href="#home" class="text-gray-700 hover:text-green-600 transition-colors duration-300">Home</a>
+                <a href="#about" class="text-gray-700 hover:text-green-600 transition-colors duration-300">About Us</a>
+                <a href="#adopt" class="text-gray-700 hover:text-green-600 transition-colors duration-300">Adopt</a>
+                <a href="#services" class="text-gray-700 hover:text-green-600 transition-colors duration-300">Services</a>
+                <a href="#contact" class="text-gray-700 hover:text-green-600 transition-colors duration-300">Contact</a>
+            </div>
+
+            <!-- Mobile Nav Toggle -->
+            <button id="mobile-menu-button" class="md:hidden p-2 text-gray-700 hover:text-green-600 focus:outline-none focus:ring-2 focus:ring-green-500 rounded-md">
+                <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"/>
+                </svg>
+            </button>
+        </nav>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white shadow-lg py-2">
+            <a href="#home" class="block px-4 py-2 text-gray-700 hover:bg-green-50 hover:text-green-600 transition-colors duration-300">Home</a>
+            <a href="#about" class="block px-4 py-2 text-gray-700 hover:bg-green-50 hover:text-green-600 transition-colors duration-300">About Us</a>
+            <a href="#adopt" class="block px-4 py-2 text-gray-700 hover:bg-green-50 hover:text-green-600 transition-colors duration-300">Adopt</a>
+            <a href="#services" class="block px-4 py-2 text-gray-700 hover:bg-green-50 hover:text-green-600 transition-colors duration-300">Services</a>
+            <a href="#contact" class="block px-4 py-2 text-gray-700 hover:bg-green-50 hover:text-green-600 transition-colors duration-300">Contact</a>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="relative bg-gradient-to-r from-green-100 to-amber-100 py-20 md:py-32 overflow-hidden">
+            <div class="container mx-auto px-4 flex flex-col md:flex-row items-center gap-8 md:gap-12 text-center md:text-left">
+                <div class="md:w-1/2 animate-fade-in">
+                    <h1 class="text-5xl md:text-6xl font-extrabold leading-tight text-green-700 mb-4">
+                        Find Your Fur-ever Friend!
+                    </h1>
+                    <p class="text-lg md:text-xl text-gray-700 mb-8">
+                        Bringing joy and companionship into homes, one happy pet at a time. Discover your perfect animal companion today.
+                    </p>
+                    <a href="#adopt" class="inline-block bg-green-600 hover:bg-green-700 text-white font-bold py-3 px-8 rounded-full text-lg transition-all duration-300 shadow-lg hover:shadow-xl transform hover:-translate-y-1">
+                        Explore Animals
+                    </a>
+                </div>
+                <div class="md:w-1/2 animate-fade-in md:delay-200">
+                    <img src="https://image.pollinations.ai/prompt/a%20diverse%20group%20of%20happy,%20healthy%20pets%20(dogs,%20cats,%20rabbits,%20birds)%20playing%20together%20in%20a%20sunny%20field,%20bokeh%20background" 
+                         alt="Happy diverse pets playing" 
+                         class="rounded-xl shadow-2xl w-full h-auto object-cover bg-gray-300 transform transition-transform duration-500 hover:scale-105">
+                </div>
+            </div>
+        </section>
+
+        <!-- About Us Section -->
+        <section id="about" class="py-16 md:py-24 bg-white">
+            <div class="container mx-auto px-4 flex flex-col md:flex-row items-center gap-10">
+                <div class="md:w-1/2 order-2 md:order-1 animate-fade-in">
+                    <img src="https://image.pollinations.ai/prompt/person%20gently%20caring%20for%20a%20small%20animal,%20showing%20love%20and%20compassion,%20soft%20lighting" 
+                         alt="Person caring for an animal" 
+                         class="rounded-xl shadow-lg w-full h-auto object-cover bg-gray-300 transform transition-transform duration-500 hover:scale-105">
+                </div>
+                <div class="md:w-1/2 order-1 md:order-2 text-center md:text-left animate-fade-in md:delay-200">
+                    <h2 class="text-4xl font-bold text-green-700 mb-6">Our Passion for Pets</h2>
+                    <p class="text-lg text-gray-700 leading-relaxed mb-4">
+                        At Paws & Claws, we believe every animal deserves a loving home. We are dedicated to the well-being and responsible rehoming of a variety of pets, ensuring they find families that will cherish them.
+                    </p>
+                    <p class="text-lg text-gray-700 leading-relaxed">
+                        With years of experience and a deep commitment to animal welfare, we meticulously care for all our companions, providing health checks, vaccinations, and socialization before they join their new families.
+                    </p>
+                    <a href="#contact" class="inline-block mt-8 text-green-600 hover:text-green-800 font-semibold transition-colors duration-300">
+                        Learn More About Our Mission 
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 inline-block ml-1" viewBox="0 0 20 20" fill="currentColor">
+                            <path fill-rule="evenodd" d="M10.293 15.707a1 1 0 010-1.414L14.586 10l-4.293-4.293a1 1 0 111.414-1.414l5 5a1 1 0 010 1.414l-5 5a1 1 0 01-1.414 0z" clip-rule="evenodd" />
+                            <path fill-rule="evenodd" d="M4.293 15.707a1 1 0 010-1.414L8.586 10l-4.293-4.293a1 1 0 111.414-1.414l5 5a1 1 0 010 1.414l-5 5a1 1 0 01-1.414 0z" clip-rule="evenodd" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Adopt Section (Available Animals) -->
+        <section id="adopt" class="py-16 md:py-24 bg-amber-50">
+            <div class="container mx-auto px-4 text-center">
+                <h2 class="text-4xl font-bold text-green-700 mb-12">Meet Our Available Companions</h2>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                    <!-- Animal Card 1 -->
+                    <div class="bg-white rounded-lg shadow-md overflow-hidden animate-fade-in group hover:shadow-xl transition-all duration-300">
+                        <img src="https://image.pollinations.ai/prompt/playful%20golden%20retriever%20puppy%20looking%20at%20camera,%20sitting%20in%20a%20grassy%20field,%20bright%20sunlight" 
+                             alt="Buddy the Golden Retriever puppy" 
+                             class="w-full h-56 object-cover bg-gray-200 transition-transform duration-500 group-hover:scale-105">
+                        <div class="p-6">
+                            <h3 class="text-2xl font-semibold text-green-600 mb-2">Buddy</h3>
+                            <p class="text-gray-600 mb-4">Golden Retriever Puppy, 4 months old</p>
+                            <p class="text-gray-700 text-sm leading-relaxed mb-5">
+                                A joyful and energetic little guy, Buddy loves to play fetch and cuddle. He's great with kids and other pets!
+                            </p>
+                            <a href="#" class="inline-block bg-green-500 hover:bg-green-600 text-white font-medium py-2 px-5 rounded-full text-sm transition-colors duration-300">
+                                Adopt Buddy
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Animal Card 2 -->
+                    <div class="bg-white rounded-lg shadow-md overflow-hidden animate-fade-in group hover:shadow-xl transition-all duration-300 delay-100">
+                        <img src="https://image.pollinations.ai/prompt/curious%20tabby%20kitten%20with%20big%20eyes,%20sitting%20on%20a%20soft%20blanket,%20indoor%20lighting" 
+                             alt="Luna the Tabby Kitten" 
+                             class="w-full h-56 object-cover bg-gray-200 transition-transform duration-500 group-hover:scale-105">
+                        <div class="p-6">
+                            <h3 class="text-2xl font-semibold text-green-600 mb-2">Luna</h3>
+                            <p class="text-gray-600 mb-4">Tabby Kitten, 8 weeks old</p>
+                            <p class="text-gray-700 text-sm leading-relaxed mb-5">
+                                Luna is a shy but sweet kitten who loves to explore and play with string. She's looking for a quiet home.
+                            </p>
+                            <a href="#" class="inline-block bg-green-500 hover:bg-green-600 text-white font-medium py-2 px-5 rounded-full text-sm transition-colors duration-300">
+                                Adopt Luna
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Animal Card 3 -->
+                    <div class="bg-white rounded-lg shadow-md overflow-hidden animate-fade-in group hover:shadow-xl transition-all duration-300 delay-200">
+                        <img src="https://image.pollinations.ai/prompt/fluffy%20bunny%20eating%20a%20carrot%20in%20a%20garden,%20cute,%20natural%20environment" 
+                             alt="Thumper the Rabbit" 
+                             class="w-full h-56 object-cover bg-gray-200 transition-transform duration-500 group-hover:scale-105">
+                        <div class="p-6">
+                            <h3 class="text-2xl font-semibold text-green-600 mb-2">Thumper</h3>
+                            <p class="text-gray-600 mb-4">Holland Lop Rabbit, 1 year old</p>
+                            <p class="text-gray-700 text-sm leading-relaxed mb-5">
+                                A gentle and curious rabbit, Thumper enjoys quiet playtime and fresh veggies. Perfect for a calm household.
+                            </p>
+                            <a href="#" class="inline-block bg-green-500 hover:bg-green-600 text-white font-medium py-2 px-5 rounded-full text-sm transition-colors duration-300">
+                                Adopt Thumper
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Animal Card 4 -->
+                    <div class="bg-white rounded-lg shadow-md overflow-hidden animate-fade-in group hover:shadow-xl transition-all duration-300 delay-300">
+                        <img src="https://image.pollinations.ai/prompt/colorful%20macaw%20parrot%20perched%20on%20a%20branch,%20tropical%20forest%20background" 
+                             alt="Rio the Macaw Parrot" 
+                             class="w-full h-56 object-cover bg-gray-200 transition-transform duration-500 group-hover:scale-105">
+                        <div class="p-6">
+                            <h3 class="text-2xl font-semibold text-green-600 mb-2">Rio</h3>
+                            <p class="text-gray-600 mb-4">Blue & Gold Macaw, 2 years old</p>
+                            <p class="text-gray-700 text-sm leading-relaxed mb-5">
+                                Rio is a vibrant and intelligent parrot who loves to mimic sounds. Needs an experienced bird owner.
+                            </p>
+                            <a href="#" class="inline-block bg-green-500 hover:bg-green-600 text-white font-medium py-2 px-5 rounded-full text-sm transition-colors duration-300">
+                                Adopt Rio
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <a href="#" class="inline-block mt-12 bg-amber-500 hover:bg-amber-600 text-white font-bold py-3 px-8 rounded-full text-lg transition-all duration-300 shadow-lg hover:shadow-xl transform hover:-translate-y-1">
+                    View All Animals
+                </a>
+            </div>
+        </section>
+
+        <!-- Services Section (Why Choose Us) -->
+        <section id="services" class="py-16 md:py-24 bg-gradient-to-br from-green-50 to-white">
+            <div class="container mx-auto px-4 text-center">
+                <h2 class="text-4xl font-bold text-green-700 mb-12">Our Commitment to Your Companion</h2>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
+                    <!-- Service Card 1 -->
+                    <div class="bg-white p-8 rounded-lg shadow-md hover:shadow-xl transition-shadow duration-300 animate-fade-in">
+                        <div class="text-green-600 mb-4">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-12 w-12 mx-auto" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" />
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-semibold text-gray-800 mb-3">Health & Wellness</h3>
+                        <p class="text-gray-600">
+                            All animals receive full veterinary check-ups, vaccinations, and are spayed/neutered before adoption.
+                        </p>
+                    </div>
+
+                    <!-- Service Card 2 -->
+                    <div class="bg-white p-8 rounded-lg shadow-md hover:shadow-xl transition-shadow duration-300 animate-fade-in delay-100">
+                        <div class="text-green-600 mb-4">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-12 w-12 mx-auto" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.206 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.794 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.794 5 16.5 5c1.706 0 3.332.477 4.5 1.253v13C19.832 18.477 18.206 18 16.5 18c-1.706 0-3.332.477-4.5 1.253" />
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-semibold text-gray-800 mb-3">Behavioral Support</h3>
+                        <p class="text-gray-600">
+                            We provide initial behavioral assessments and guidance to ensure a smooth transition into your home.
+                        </p>
+                    </div>
+
+                    <!-- Service Card 3 -->
+                    <div class="bg-white p-8 rounded-lg shadow-md hover:shadow-xl transition-shadow duration-300 animate-fade-in delay-200">
+                        <div class="text-green-600 mb-4">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-12 w-12 mx-auto" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H2m2-2a4 4 0 004 4h12M5 12h10M4 18H2v-6a4 4 0 014-4h.5M18 10a4 4 0 11-8 0 4 4 0 018 0z" />
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-semibold text-gray-800 mb-3">Community & Resources</h3>
+                        <p class="text-gray-600">
+                            Join our community of pet lovers and gain access to helpful resources and ongoing support.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section class="py-16 md:py-24 bg-amber-100">
+            <div class="container mx-auto px-4 text-center">
+                <h2 class="text-4xl font-bold text-green-700 mb-12">Happy Homes, Happy Hearts</h2>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Testimonial 1 -->
+                    <div class="bg-white p-8 rounded-lg shadow-md animate-fade-in hover:shadow-xl transition-shadow duration-300">
+                        <p class="text-lg italic text-gray-700 mb-6">
+                            "Adopting Max from Paws & Claws was the best decision! He's brought so much joy into our lives. The process was smooth and supportive."
+                        </p>
+                        <div class="flex items-center justify-center">
+                            <img src="https://image.pollinations.ai/prompt/happy%20woman%20with%20her%20dog,%20smiling,%20outdoors" alt="Customer Sarah" class="w-16 h-16 rounded-full object-cover mr-4 bg-gray-200">
+                            <div>
+                                <p class="font-semibold text-gray-800">Sarah M.</p>
+                                <p class="text-sm text-gray-500">New Dog Owner</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Testimonial 2 -->
+                    <div class="bg-white p-8 rounded-lg shadow-md animate-fade-in delay-100 hover:shadow-xl transition-shadow duration-300">
+                        <p class="text-lg italic text-gray-700 mb-6">
+                            "Luna, our kitten, is thriving! Paws & Claws ensured she was healthy and well-socialized. We're so grateful for their dedication."
+                        </p>
+                        <div class="flex items-center justify-center">
+                            <img src="https://image.pollinations.ai/prompt/happy%20young%20couple%20with%20their%20cat,%20indoor,%20cozy" alt="Customer John & Emily" class="w-16 h-16 rounded-full object-cover mr-4 bg-gray-200">
+                            <div>
+                                <p class="font-semibold text-gray-800">John & Emily P.</p>
+                                <p class="text-sm text-gray-500">Cat Parents</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Testimonial 3 -->
+                    <div class="bg-white p-8 rounded-lg shadow-md animate-fade-in delay-200 hover:shadow-xl transition-shadow duration-300">
+                        <p class="text-lg italic text-gray-700 mb-6">
+                            "I found my dream rabbit, Thumper, here! The staff was incredibly knowledgeable and helped me prepare for a new pet. Highly recommend!"
+                        </p>
+                        <div class="flex items-center justify-center">
+                            <img src="https://image.pollinations.ai/prompt/happy%20person%20holding%20a%20rabbit,%20smiling,%20garden" alt="Customer David R." class="w-16 h-16 rounded-full object-cover mr-4 bg-gray-200">
+                            <div>
+                                <p class="font-semibold text-gray-800">David R.</p>
+                                <p class="text-sm text-gray-500">Rabbit Enthusiast</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="py-16 md:py-24 bg-white">
+            <div class="container mx-auto px-4 text-center">
+                <h2 class="text-4xl font-bold text-green-700 mb-12">Get in Touch</h2>
+                
+                <div class="flex flex-col md:flex-row gap-10 max-w-4xl mx-auto">
+                    <!-- Contact Form -->
+                    <div class="md:w-1/2 bg-amber-50 p-8 rounded-lg shadow-md animate-fade-in hover:shadow-xl transition-shadow duration-300">
+                        <h3 class="text-2xl font-semibold text-green-700 mb-6">Send Us a Message</h3>
+                        <form action="#" method="POST" class="space-y-6">
+                            <div>
+                                <label for="name" class="block text-left text-sm font-medium text-gray-700 mb-1">Name</label>
+                                <input type="text" id="name" name="name" class="w-full px-4 py-2 border border-gray-300 rounded-md focus:ring-green-500 focus:border-green-500 transition-colors duration-200" placeholder="Your Name" required>
+                            </div>
+                            <div>
+                                <label for="email" class="block text-left text-sm font-medium text-gray-700 mb-1">Email</label>
+                                <input type="email" id="email" name="email" class="w-full px-4 py-2 border border-gray-300 rounded-md focus:ring-green-500 focus:border-green-500 transition-colors duration-200" placeholder="your@email.com" required>
+                            </div>
+                            <div>
+                                <label for="message" class="block text-left text-sm font-medium text-gray-700 mb-1">Message</label>
+                                <textarea id="message" name="message" rows="5" class="w-full px-4 py-2 border border-gray-300 rounded-md focus:ring-green-500 focus:border-green-500 transition-colors duration-200" placeholder="How can we help you?" required></textarea>
+                            </div>
+                            <button type="submit" class="w-full bg-green-600 hover:bg-green-700 text-white font-bold py-3 px-6 rounded-md transition-all duration-300 shadow-md hover:shadow-lg transform hover:-translate-y-0.5">
+                                Send Message
+                            </button>
+                        </form>
+                    </div>
+
+                    <!-- Contact Info -->
+                    <div class="md:w-1/2 p-8 rounded-lg shadow-md bg-green-50 animate-fade-in delay-100 hover:shadow-xl transition-shadow duration-300">
+                        <h3 class="text-2xl font-semibold text-green-700 mb-6">Our Contact Details</h3>
+                        <div class="space-y-6 text-left">
+                            <p class="flex items-center text-gray-700">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-green-600 mr-3" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 00.948-.684L14.432 2.06a2.003 2.003 0 012.32.746l2.57 3.23c.535.673.111 1.656-.806 1.656H16V6a1 1 0 011-1h4a1 1 0 011 1v12a1 1 0 01-1 1h-4a1 1 0 01-1-1v-2h-3.32a1 1 0 00-.948.684L9.568 21.94a2.003 2.003 0 01-2.32-.746l-2.57-3.23C3.705 17.344 4.129 16.36 5.045 16.36H8v-1c0-1.105.895-2 2-2h4a2 2 0 012 2v2a2 2 0 002 2h4a2 2 0 002-2V8a2 2 0 00-2-2h-4a2 2 0 00-2 2v1c0 1.105-.895 2-2 2H8a2 2 0 01-2-2v-2a2 2 0 00-2-2H4a2 2 0 00-2 2v6a2 2 0 002 2z" />
+                                </svg>
+                                <span>(123) 456-7890</span>
+                            </p>
+                            <p class="flex items-center text-gray-700">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-green-600 mr-3" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8m-2 9V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2h14a2 2 0 002-2z" />
+                                </svg>
+                                <span>info@pawsnclaws.com</span>
+                            </p>
+                            <p class="flex items-start text-gray-700">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-green-600 mr-3 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                                </svg>
+                                <span>123 Animal Lovers Lane, Petville, PA 12345</span>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-gray-300 py-12">
+        <div class="container mx-auto px-4 text-center md:flex md:justify-between md:items-center">
+            <div class="mb-6 md:mb-0">
+                <a href="#" class="text-3xl font-bold text-green-500 hover:text-green-400 transition-colors duration-300">Paws & Claws</a>
+                <p class="mt-2 text-sm">&copy; 2023 All rights reserved.</p>
+            </div>
+            
+            <div class="flex justify-center space-x-6 mb-6 md:mb-0">
+                <a href="#about" class="text-gray-400 hover:text-white transition-colors duration-300">About Us</a>
+                <a href="#adopt" class="text-gray-400 hover:text-white transition-colors duration-300">Adopt</a>
+                <a href="#services" class="text-gray-400 hover:text-white transition-colors duration-300">Services</a>
+                <a href="#contact" class="text-gray-400 hover:text-white transition-colors duration-300">Contact</a>
+            </div>
+
+            <div class="flex justify-center space-x-4">
+                <a href="#" class="text-gray-400 hover:text-green-500 transition-colors duration-300">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M9 8h-3v4h3v12h5v-12h3.642l.358-4h-4v-1.667c0-.955.192-1.333 1.115-1.333h2.885v-5h-3.808c-3.27 0-3.692 2.126-3.692 4.004v2.996z"/>
+                    </svg>
+                </a>
+                <a href="#" class="text-gray-400 hover:text-green-500 transition-colors duration-300">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.791-1.574 2.164-2.722-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.593 0-6.492 2.902-6.492 6.492 0 .511.058 1.007.162 1.481-5.397-.271-10.197-2.868-13.407-6.794-.555.959-.875 2.071-.875 3.227 0 2.256 1.155 4.254 2.91 5.464-.859-.026-1.65-.26-2.35-.615v.08c0 3.153 2.23 5.795 5.196 6.402-.544.148-1.115.225-1.702.225-.418 0-.823-.041-1.22-.116.834 2.571 3.227 4.483 6.074 4.532-2.22.179-4.385-.308-6.19-1.359-1.902 1.21-4.14 1.928-6.597 1.928-.43 0-.853-.025-1.267-.077 3.064 1.836 6.755 2.902 10.59 2.902 12.744 0 19.743-10.557 19.743-19.743 0-.3-.008-.597-.02-.898.855-.619 1.59-1.383 2.177-2.267z"/>
+                    </svg>
+                </a>
+                <a href="#" class="text-gray-400 hover:text-green-500 transition-colors duration-300">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.772 1.667 4.97 4.919.058 1.265.069 1.645.069 4.849 0 3.204-.012 3.584-.07 4.85-1.282 3.252-1.667 4.772-4.919 4.969-1.266.058-1.644.069-4.85.069-3.204 0-3.584-.012-4.85-.07-3.252-1.28-4.772-1.667-4.969-4.919-.058-1.265-.069-1.645-.069-4.849 0-3.204.012-3.584.07-4.849 1.282-3.251 1.667-4.772 4.919-4.969 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.073 4.948.073 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.689-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4s1.791-4 4-4 4 1.79 4 4-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript for Mobile Menu Toggle and Smooth Scrolling -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const mobileMenuButton = document.getElementById('mobile-menu-button');
+            const mobileMenu = document.getElementById('mobile-menu');
+
+            mobileMenuButton.addEventListener('click', function() {
+                mobileMenu.classList.toggle('hidden');
+            });
+
+            // Close mobile menu when a link is clicked
+            mobileMenu.querySelectorAll('a').forEach(link => {
+                link.addEventListener('click', function() {
+                    mobileMenu.classList.add('hidden');
+                });
+            });
+
+            // Smooth scrolling for anchor links
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+
+                    document.querySelector(this.getAttribute('href')).scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                });
+            });
+        });
+    </script>
+</body>
+</html>
